@@ -1,3 +1,28 @@
+# 💰 WalletIQ
+### AI-Powered Personal Expense Tracker
+## 👨‍💻 Created By
+
+**Yallavula Yaswanth**
+
+CSE — Artificial Intelligence & Machine Learning.
+WalletIQ is a smart personal finance application that helps users
+track income and expenses, automatically categorize transactions using
+AI/ML, and understand their spending patterns through analytics.
+## 🚀 Live Demo
+
+🌐 **WalletIQ:**  
+https://walletiq.streamlit.app/
+## ✨ Features
+
+- 💰 Track income and expenses
+- 📝 Add transaction descriptions
+- 🤖 AI-powered expense category suggestions
+- 📊 Expense analytics
+- 📈 Data visualization
+- 📅 Date-based transaction tracking
+- 💾 Transaction data storage
+- 📄 Report generation
+- 🧠 Machine-learning based categorization
 # 💰 Smart AI Expense Tracker
 
 An intelligent personal finance management application built with Python, Streamlit, SQLite, Pandas, and Machine Learning.
